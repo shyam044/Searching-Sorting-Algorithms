@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+        integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+        integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
+        crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"
+        integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h1 class="main-heading-decoration">Searching & Sorting Algorithms</h1>
+    <div class="card">
+        <h1 class="heading-decoration">Searching:</h1>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th rowspan="2" style="text-align: center;">Name</th>
+                    <th rowspan="2" style="text-align: center;">Recurrence Relation</th>
+                    <th colspan="3" style="text-align: center;">Time Complexity</th>
+                    <th colspan="2" style="text-align: center;">Space Complexity</th>
+                </tr>
+                <tr>
+                    <th style="text-align: center;">Best</th>
+                    <th style="text-align: center;">Average</th>
+                    <th style="text-align: center;">Worst</th>
+                    <th style="text-align: center;">Iterative</th>
+                    <th style="text-align: center;">Recursive</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="text-align: center;">Linear Search</td>
+                    <td style="text-align: center;">T(n)=T(n-1)+1</td>
+                    <td style="text-align: center;">&Theta;(1)</td>
+                    <td style="text-align: center;">&Theta;(n)</td>
+                    <td style="text-align: center;">&Theta;(n)</td>
+                    <td style="text-align: center;">&Theta;(1)</td>
+                    <td style="text-align: center;">&Theta;(n)</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center;">Binary Search</td>
+                    <td style="text-align: center;">T(n)=T(n/2)+1</td>
+                    <td style="text-align: center;">&Theta;(1)</td>
+                    <td style="text-align: center;">&Theta;(logn)</td>
+                    <td style="text-align: center;">&Theta;(logn)</td>
+                    <td style="text-align: center;">&Theta;(1)</td>
+                    <td style="text-align: center;">&Theta;(logn)</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="card">
+        <h1 class="heading-decoration">Sorting:</h1>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th rowspan="2" style="text-align: center;">Name</th>
+                    <th rowspan="2" style="text-align: center;">Recurrence Relation</th>
+                    <th colspan="3" style="text-align: center;">Time Complexity</th>
+                    <th colspan="2" style="text-align: center;">Space Complexity</th>
+                    <th rowspan="2" style="text-align: center;">Type</th>
+                </tr>
+                <tr>
+                    <th style="text-align: center;">Best</th>
+                    <th style="text-align: center;">Average</th>
+                    <th style="text-align: center;">Worst</th>
+                    <th style="text-align: center;">Iterative</th>
+                    <th style="text-align: center;">Recursive</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="text-align: center;">Bubble sort</td>
+                    <td style="text-align: center;">T(n)=T(n-1)+n</td>
+                    <td style="text-align: center;">&Theta;(n)</td>
+                    <td style="text-align: center;">&Theta;(n<sup>2</sup>)</td>
+                    <td style="text-align: center;">&Theta;(n<sup>2</sup>)</td>
+                    <td style="text-align: center;">&Theta;(1)</td>
+                    <td style="text-align: center;">&Theta;(n)</td>
+                    <td style="text-align: center;">Inplace & Stable Sorting</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center;">Selection Sort</td>
+                    <td style="text-align: center;">T(n)=T(n-1)+n</td>
+                    <td style="text-align: center;">&Theta;(n<sup>2</sup>)</td>
+                    <td style="text-align: center;">&Theta;(n<sup>2</sup>)</td>
+                    <td style="text-align: center;">&Theta;(n<sup>2</sup>)</td>
+                    <td style="text-align: center;">&Theta;(1)</td>
+                    <td style="text-align: center;">&Theta;(n)</td>
+                    <td style="text-align: center;">Inplace & Unstable Sorting</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center;">Insertion Sort</td>
+                    <td style="text-align: center;">T(n)=T(n-1)+n</td>
+                    <td style="text-align: center;">&Theta;(n)</td>
+                    <td style="text-align: center;">&Theta;(n<sup>2</sup>)</td>
+                    <td style="text-align: center;">&Theta;(n<sup>2</sup>)</td>
+                    <td style="text-align: center;">&Theta;(1)</td>
+                    <td style="text-align: center;">&Theta;(n)</td>
+                    <td style="text-align: center;">Inplace & Stable Sorting</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center;">Quick Sort</td>
+                    <td style="text-align: center;">T(n)=2.T(n/2)+n</td>
+                    <td style="text-align: center;">&Theta;(nlogn)</td>
+                    <td style="text-align: center;">&Theta;(nlogn)</td>
+                    <td style="text-align: center;">&Theta;(n<sup>2</sup>)</td>
+                    <td style="text-align: center;">&Theta;(1)</td>
+                    <td style="text-align: center;">&Theta;(logn)</td>
+                    <td style="text-align: center;">Inplace & Unstable Sorting</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center;">Merge Sort</td>
+                    <td style="text-align: center;">T(n)=2.T(n/2)+n</td>
+                    <td style="text-align: center;">&Theta;(nlogn)</td>
+                    <td style="text-align: center;">&Theta;(nlogn)</td>
+                    <td style="text-align: center;">&Theta;(nlogn)</td>
+                    <td style="text-align: center;">&Theta;(n)</td>
+                    <td style="text-align: center;">&Theta;(n)</td>
+                    <td style="text-align: center;">Outplace & Stable Sorting</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center;">Heap Sort</td>
+                    <td style="text-align: center;">T(n) = T(n - 1) + log n</td>
+                    <td style="text-align: center;">&Theta;(nlogn)</td>
+                    <td style="text-align: center;">&Theta;(nlogn)</td>
+                    <td style="text-align: center;">&Theta;(nlogn)</td>
+                    <td style="text-align: center;">&Theta;(1)</td>
+                    <td style="text-align: center;">&Theta;(logn)</td>
+                    <td style="text-align: center;">Inplace & Unstable Sorting</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center;">Radix Sort</td>
+                    <td style="text-align: center;">T(k) = T(k - 1) + n</td>
+                    <td style="text-align: center;">&Theta;(1)</td>
+                    <td style="text-align: center;">&Theta;(n)</td>
+                    <td style="text-align: center;">&Theta;(n<sup>2</sup>)</td>
+                    <td style="text-align: center;">&Theta;(n)</td>
+                    <td style="text-align: center;">&Theta;(n.k)</td>
+                    <td style="text-align: center;">Outplace & Stable Sorting</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="d-flex flex-row justify-content-between">
+            <a href="https://shyam044.github.io/Time-Complexity/" class="btn btn-danger">Prev</a>
+    <a href="" class="btn btn-primary">Next</a>
+    </div>
+</body>
+
+</html>
